@@ -23,12 +23,11 @@ To add RoelTyper to your baseline just add this:
     	with: [ spec repository: 'github://RMODINRIA/RoelTyper:v1.x.x/src' ]
 ```
 
-Note that you can replace the #v1.x.x by a branch as #master or #development or a tag as #v1.0.0, #v1.? or #v1.2.x.
+Note that you can replace #v1.x.x by #master or by a tag such as #v1.0.0, #v1.0.x or #v1.x.x. The floating tags move to the latest release of their line, see [CONTRIBUTING.md](CONTRIBUTING.md#releases-and-semantic-versioning).
 
 ## Smalltalk versions compatibility
 
-| Version 		| Compatible Pharo versions 	| 
-|-------------	|---------------------------	|
-| 1.x.x       	| Pharo 7.0						|
-| Dev       	| Pharo 7.0						|
-| master       	| Pharo 6.1 - 12.0				|
+| Version     | Compatible Pharo versions |
+|-------------|---------------------------|
+| 1.x.x       | Pharo 7.0                 |
+| master      | Pharo 6.1 - 13            |
